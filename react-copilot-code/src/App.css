@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+.pagination-container {
+    font-family: Arial, sans-serif;
+    margin: 20px auto;
+    max-width: 600px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .pagination-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 0 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .pagination-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .pagination-text {
+    margin: 0 10px;
+    font-size: 16px;
+  }
+  
+  .pagination-select {
+    padding: 5px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+  }
+  
+  .employee-list {
+    text-align: left;
+  }
+  
+  .employee-header {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .employee-items {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .employee-item {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .employee-item:last-child {
+    border-bottom: none;
+  }

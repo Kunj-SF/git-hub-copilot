@@ -1,0 +1,33 @@
+{
+  "name": "mcp-with-githubcopilot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "nodemon index.js",
+    "dev": "tsc -w"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@figma/rest-api-spec": "^0.31.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@octokit/rest": "^22.0.0",
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.21",
+    "axios": "^1.9.0",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "js-yaml": "^4.1.0",
+    "node-fetch": "^2.7.0",
+    "nodemon": "^3.1.10",
+    "openai": "^5.0.1",
+    "path": "^0.12.7",
+    "twitter-api-v2": "^1.23.2",
+    "typescript": "^5.8.3",
+    "zod": "^3.25.30"
+  }
+}

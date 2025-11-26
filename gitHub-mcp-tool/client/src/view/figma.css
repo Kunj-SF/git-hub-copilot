@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FFFFFF;
+    color: #2E2E2E;
+}
+
+.recipe-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.recipe-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.recipe-number img {
+    width: 80px;
+    height: auto;
+}
+
+.recipe-title h1 {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.recipe-description {
+    font-size: 18px;
+    color: #666666;
+}
+
+.recipe-main {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.recipe-image-container {
+    position: relative;
+    flex: 1;
+}
+
+.main-plate {
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+}
+
+.rucola-decoration {
+    position: absolute;
+    width: 120px;
+    top: -20px;
+    right: -30px;
+    transform: rotate(45deg);
+}
+
+.circle-decoration {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    width: 100px;
+}
+
+.circle-decoration img {
+    width: 100%;
+    height: auto;
+}
+
+.recipe-details {
+    flex: 1;
+    padding: 20px;
+}
+
+.ingredients-section {
+    margin-bottom: 40px;
+}
+
+.ingredients-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.ingredients-section ul {
+    list-style: none;
+}
+
+.ingredients-section li {
+    font-size: 18px;
+    margin-bottom: 12px;
+    padding-left: 24px;
+    position: relative;
+}
+
+.ingredients-section li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #00B207;
+}
+
+.nutrition-info {
+    background-color: #F8F8F8;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.nutrition-image {
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .recipe-main {
+        flex-direction: column;
+    }
+    
+    .recipe-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .recipe-title h1 {
+        font-size: 36px;
+    }
+    
+    .rucola-decoration {
+        width: 80px;
+        top: -10px;
+        right: -10px;
+    }
+    
+    .circle-decoration {
+        width: 60px;
+        bottom: -10px;
+        left: -10px;
+    }
+}
